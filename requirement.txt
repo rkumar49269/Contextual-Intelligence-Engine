@@ -1,0 +1,8 @@
+langchain
+langchain-huggingface
+langchain-experimental
+sentence-transformers
+pypdfium2
+pinecone-client
+rank_bm25
+langchain-groq

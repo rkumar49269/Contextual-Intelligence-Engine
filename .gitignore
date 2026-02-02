@@ -1,0 +1,9 @@
+# Local environment and API keys
+.env
+__pycache__/
+
+# Large data files
+data/*.pdf
+
+# Python virtual environment
+venv/
